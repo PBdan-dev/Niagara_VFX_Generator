@@ -1,0 +1,5 @@
+{"bandeau": "Même effet, seule la texture de l'éclat change",
+ "motif": "st_{moment}_{source}.txt", "cellule": [480, 480], "zoom": 0.7,
+ "colonnes": [["f0", "≈ 0,02 s"], ["f1", "≈ 0,05 s"], ["f2", "≈ 0,10 s"], ["f3", "≈ 0,14 s"]],
+ "lignes": [["PACK", ["TEXTURE DU PACK", "NS_T_Impact"], "#ebebeb"], ["FLUX", ["TEXTURE FLUX2", "NS_Impact_Flux_01", "masque 3, centre adouci"], "#78c8ff"]],
+ "bas": ["3 MASQUES GÉNÉRÉS", "textures/impact/T_Impact_Flux_vignettes.png"]}

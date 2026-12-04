@@ -1,0 +1,1 @@
+{"bandeau": "BRUME comme couche d'ambiance", "motif": "mc_{moment}_{source}.txt", "cellule": [640, 360], "zoom": 1.0, "colonnes": [["1", "avec brume"]], "lignes": [["CPOR", ["Portail Flux", "+ NS_T_Mist"], "#ebebeb"], ["CCER", ["Cercle magique v2", "+ NS_T_Mist"], "#ebebeb"], ["CFEU", ["Feu Pack", "+ NS_T_Mist"], "#ebebeb"]]}

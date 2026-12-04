@@ -1,0 +1,1 @@
+{"prefixe": "s1", "source": "SPV2", "nombre": 8, "pas": 0.08, "bandeau": "ÉTINCELLES v2", "colonnes": 4, "moments": [[0, "DÉPART", "#ffe9b0"], [1, "VOL", "#ffc070"], [2, "RALENTI", "#ff9a50"], [3, "EXTINCTION", "#c08060"]], "planche": "travail/sparks_v2_sequence.png", "gif": "previews/final/Sparks_v2.gif"}

@@ -1,0 +1,577 @@
+﻿projet;pack;systeme;archetype_id;archetype;style_presume;sim;renderers;flipbook;taille_ko;chemin;famille
+Deeper 5.1;0_CoreGame;NS_Essai;0;Non classé;projet PB;CPU;mesh;;408;0_CoreGame/F_Effects/Claude/Metal/_a_supprimer;ns_essai
+Deeper 5.1;AdvancedMagicFX13;NS_ky_burst;0;Non classé;semi-réaliste;CPU;sprite+mesh;;3795;AdvancedMagicFX13/Particles/Niagara;ns_ky_burst
+Deeper 5.1;AdvancedMagicFX13;NS_ky_burst_2;0;Non classé;semi-réaliste;CPU;sprite+mesh;;3612;AdvancedMagicFX13/Particles/Niagara;ns_ky_burst
+Deeper 5.1;FX_RPGEffects;NS_Archer_Caltrops;0;Non classé;semi-réaliste;CPU;sprite+mesh;oui;1453;FX_RPGEffects/ParticlesNiagara/Archer/Caltrops;ns_archer_caltrops
+Deeper 5.1;0_CoreGame;NS_Hit_Spark;1;Impact/hit;projet PB;CPU;sprite+ribbon;;515;0_CoreGame/F_Effects/Claude;ns_hit_spark
+Deeper 5.1;0_CoreGame;NS_Metal_Bond_Impact;1;Impact/hit;projet PB;CPU;sprite;oui;1913;0_CoreGame/F_Effects/Claude/Metal;ns_metal_bond_impact
+Deeper 5.1;0_CoreGame;NS_Metal_Bond_Impact_boucle;1;Impact/hit;projet PB;CPU;sprite;oui;1669;0_CoreGame/F_Effects/Claude/Metal/_a_supprimer;ns_metal_bond_impact_boucle
+Deeper 5.1;0_CoreGame;NS_PoiseBreak_Shards;1;Impact/hit;projet PB;CPU;sprite+ribbon;;515;0_CoreGame/F_Effects/Claude;ns_poisebreak_shards
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;2337;AdvancedMagicFX12/particles/Niagara;ns_ky_hit
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_dark;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;2415;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_dark
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_dark1;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;1966;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_dark
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_fire;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;3647;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_fire
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_ice;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;2994;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_ice
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_shine;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;2300;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_shine
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_thunder;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;oui;2824;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_thunder
+Deeper 5.1;AdvancedMagicFX12;NS_ky_hit_water;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;;2585;AdvancedMagicFX12/particles/Niagara;ns_ky_hit_water
+Deeper 5.1;AdvancedMagicFX13;NS_ky_impact;1;Impact/hit;semi-réaliste;CPU;sprite+light;oui;1431;AdvancedMagicFX13/Particles/Niagara;ns_ky_impact
+Deeper 5.1;FX_RPGEffects;NS_Warrior_ChainHit;1;Impact/hit;semi-réaliste;CPU;sprite+mesh;oui;3931;FX_RPGEffects/ParticlesNiagara/Warrior/ChainHit;ns_warrior_chainhit
+Deeper 5.1;FX_RPGEffects;NS_Warrior_EarthCrack;1;Impact/hit;semi-réaliste;CPU;sprite+mesh;oui;2600;FX_RPGEffects/ParticlesNiagara/Warrior/EarthCrack;ns_warrior_earthcrack
+Deeper 5.1;FX_RPGEffects;NS_Warrior_HeavyImpact;1;Impact/hit;semi-réaliste;CPU;sprite+mesh;oui;1540;FX_RPGEffects/ParticlesNiagara/Warrior/HeavyImpact;ns_warrior_heavyimpact
+Deeper 5.1;FX_RPGEffects;NS_Warrior_HeavyImpact1;1;Impact/hit;semi-réaliste;CPU;sprite+mesh+light;oui;827;FX_RPGEffects/ParticlesNiagara/Warrior/HeavyImpact;ns_warrior_heavyimpact
+Deeper 5.1;FX_RPGEffects;NS_Warrior_HeavyImpact2;1;Impact/hit;semi-réaliste;GPU;sprite+mesh+light;oui;2943;FX_RPGEffects/ParticlesNiagara/Warrior/HeavyImpact;ns_warrior_heavyimpact
+Deeper 5.1;FX_VarietyPack;NS_ky_hit3;1;Impact/hit;semi-réaliste;CPU;sprite+light;oui;661;FX_VarietyPack/Particles;ns_ky_hit
+Deeper 5.1;Hack_And_Slash_FX;NS_Sword_Impact;1;Impact/hit;stylisé;GPU;sprite+light;;3886;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_sword_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Sword_Impact_2;1;Impact/hit;stylisé;CPU;sprite;;1088;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_sword_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Sword_Impact_Ennemy;1;Impact/hit;stylisé;GPU;sprite+light;;3928;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_sword_impact_ennemy
+Deeper 5.1;Hack_And_Slash_FX;NS_White_Impact;1;Impact/hit;stylisé;CPU;sprite;;1110;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_white_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_White_Impact1;1;Impact/hit;stylisé;GPU;sprite+light;oui;2609;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_white_impact
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Basic;1;Impact/hit;stylisé;GPU;sprite;;908;SlashTrail_SoftTofu/Niagara/Basic;ns_hit_basic
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Basic_Once;1;Impact/hit;stylisé;GPU;sprite;;908;SlashTrail_SoftTofu/Niagara/Basic;ns_hit_basic
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_CyberPunk;1;Impact/hit;stylisé;GPU;sprite;oui;2094;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_hit_cyberpunk
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_CyberPunk_Once;1;Impact/hit;stylisé;GPU;sprite;oui;2096;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_hit_cyberpunk
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Dark;1;Impact/hit;stylisé;GPU;sprite;;1417;SlashTrail_SoftTofu/Niagara/Dark;ns_hit_dark
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Dark_Once;1;Impact/hit;stylisé;GPU;sprite;;1415;SlashTrail_SoftTofu/Niagara/Dark;ns_hit_dark
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Distortion;1;Impact/hit;stylisé;GPU;sprite;;1196;SlashTrail_SoftTofu/Niagara/Distortion_Only;ns_hit_distortion
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Distortion_Once;1;Impact/hit;stylisé;GPU;sprite;;1196;SlashTrail_SoftTofu/Niagara/Distortion_Only;ns_hit_distortion
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Fire;1;Impact/hit;stylisé;GPU;sprite;;1343;SlashTrail_SoftTofu/Niagara/Fire;ns_hit_fire
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Fire_Once;1;Impact/hit;stylisé;GPU;sprite;;1342;SlashTrail_SoftTofu/Niagara/Fire;ns_hit_fire
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Ice;1;Impact/hit;stylisé;GPU;sprite+mesh;;1839;SlashTrail_SoftTofu/Niagara/Ice;ns_hit_ice
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Ice_Once;1;Impact/hit;stylisé;GPU;sprite+mesh;;1839;SlashTrail_SoftTofu/Niagara/Ice;ns_hit_ice
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_LightSaber;1;Impact/hit;stylisé;GPU;sprite;oui;1465;SlashTrail_SoftTofu/Niagara/LightSaber;ns_hit_lightsaber
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_LightSaber_Once;1;Impact/hit;stylisé;GPU;sprite;oui;1464;SlashTrail_SoftTofu/Niagara/LightSaber;ns_hit_lightsaber
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Lightning;1;Impact/hit;stylisé;GPU;sprite;oui;1453;SlashTrail_SoftTofu/Niagara/Lightning;ns_hit_lightning
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Lightning_once;1;Impact/hit;stylisé;GPU;sprite;oui;1452;SlashTrail_SoftTofu/Niagara/Lightning;ns_hit_lightning
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Matrix;1;Impact/hit;stylisé;GPU;sprite;oui;1525;SlashTrail_SoftTofu/Niagara/Matrix;ns_hit_matrix
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Matrix_Once;1;Impact/hit;stylisé;GPU;sprite;oui;1010;SlashTrail_SoftTofu/Niagara/Matrix;ns_hit_matrix
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Music;1;Impact/hit;stylisé;GPU;sprite+ribbon+mesh;oui;1465;SlashTrail_SoftTofu/Niagara/Music;ns_hit_music
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Music_Once;1;Impact/hit;stylisé;GPU;sprite+ribbon+mesh;oui;1462;SlashTrail_SoftTofu/Niagara/Music;ns_hit_music
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Mystic;1;Impact/hit;stylisé;GPU;sprite;oui;1978;SlashTrail_SoftTofu/Niagara/Mystic;ns_hit_mystic
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Mystic_Once;1;Impact/hit;stylisé;GPU;sprite;oui;1978;SlashTrail_SoftTofu/Niagara/Mystic;ns_hit_mystic
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Nature;1;Impact/hit;stylisé;GPU;sprite+mesh;;1853;SlashTrail_SoftTofu/Niagara/Nature;ns_hit_nature
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Nature_Once;1;Impact/hit;stylisé;GPU;sprite+mesh;;1848;SlashTrail_SoftTofu/Niagara/Nature;ns_hit_nature
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Sand;1;Impact/hit;stylisé;GPU;sprite;oui;1441;SlashTrail_SoftTofu/Niagara/Sand;ns_hit_sand
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Sand_Once;1;Impact/hit;stylisé;GPU;sprite;oui;1440;SlashTrail_SoftTofu/Niagara/Sand;ns_hit_sand
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Scifi;1;Impact/hit;stylisé;GPU;sprite;oui;2096;SlashTrail_SoftTofu/Niagara/Scifi;ns_hit_scifi
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Scifi_Once;1;Impact/hit;stylisé;GPU;sprite;oui;2096;SlashTrail_SoftTofu/Niagara/Scifi;ns_hit_scifi
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Wind;1;Impact/hit;stylisé;GPU;sprite+mesh;;1349;SlashTrail_SoftTofu/Niagara/Wind;ns_hit_wind
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_Wind_Once;1;Impact/hit;stylisé;GPU;sprite+mesh;;1348;SlashTrail_SoftTofu/Niagara/Wind;ns_hit_wind
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_water;1;Impact/hit;stylisé;GPU;sprite;oui;1576;SlashTrail_SoftTofu/Niagara/Water;ns_hit_water
+Migrate_Project;SlashTrail_SoftTofu;NS_Hit_water_Once;1;Impact/hit;stylisé;GPU;sprite;oui;1599;SlashTrail_SoftTofu/Niagara/Water;ns_hit_water
+Deeper 5.1;sA_Megapack_v1;NS_BasicHit;1;Impact/hit;stylisé;CPU;sprite;oui;2286;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_basichit
+Deeper 5.1;sA_Megapack_v1;NS_BasicHit_2;1;Impact/hit;stylisé;CPU;sprite;oui;2585;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_basichit
+Deeper 5.1;sA_Megapack_v1;NS_Hit;1;Impact/hit;stylisé;CPU;sprite;;3290;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit2;1;Impact/hit;stylisé;CPU;sprite;;3528;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit3;1;Impact/hit;stylisé;CPU;sprite;;4714;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit4;1;Impact/hit;stylisé;CPU;sprite;;4646;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit5;1;Impact/hit;stylisé;CPU;sprite;;4477;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit6;1;Impact/hit;stylisé;CPU;sprite+mesh;;3310;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit7;1;Impact/hit;stylisé;CPU;sprite;oui;1536;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_1;1;Impact/hit;stylisé;CPU;mesh;;1532;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_2;1;Impact/hit;stylisé;CPU;sprite+mesh;;1855;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_3;1;Impact/hit;stylisé;CPU;mesh;;1088;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_4;1;Impact/hit;stylisé;CPU;sprite+mesh;;2153;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_5;1;Impact/hit;stylisé;CPU;sprite+mesh;;2262;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_hit
+Deeper 5.1;sA_Megapack_v1;NS_Hit_Ray;1;Impact/hit;stylisé;CPU;sprite+mesh;;2673;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_hit_ray
+Deeper 5.1;sA_Megapack_v1;NS_Impact_1;1;Impact/hit;stylisé;CPU;sprite;;1137;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_impact
+Deeper 5.1;sA_Megapack_v1;NS_Impact_2;1;Impact/hit;stylisé;CPU;sprite+mesh;;1983;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_impact
+Deeper 5.1;FX_RPGEffects;NS_Priest_Wave;4;Onde de choc;semi-réaliste;CPU;sprite;oui;1533;FX_RPGEffects/ParticlesNiagara/Priest/Wave;ns_priest_wave
+Deeper 5.1;FX_RPGEffects;NS_Warrior_EarthSlam;4;Onde de choc;semi-réaliste;CPU;mesh;;330;FX_RPGEffects/ParticlesNiagara/Warrior/EarthSlam;ns_warrior_earthslam
+Deeper 5.1;FX_RPGEffects;NS_Warrior_Shout;4;Onde de choc;semi-réaliste;CPU;sprite;oui;1483;FX_RPGEffects/ParticlesNiagara/Warrior/Shout;ns_warrior_shout
+Migrate_Project;Free_Spells;NS_Free_Spells_Shockwave;4;Onde de choc;stylisé;CPU;sprite+mesh;oui;4405;Free_Spells/VFX_Niagara;ns_free_spells_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Black_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Black_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Black_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Green_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Green_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Green_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Lavender_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Lavender_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Lavender_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Orange_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Orange_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Orange_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Pink_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Pink_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Pink_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Purple_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Purple_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Purple_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_RGB_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_RGB_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_RGB_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Red_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Red_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Red_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Teal_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Teal_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Teal_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_White_1s;4;Onde de choc;à vérifier;CPU;mesh;;687;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_White_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_White_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Yellow_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Yellow_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_01_Yellow_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_02_White_1s;4;Onde de choc;à vérifier;CPU;mesh;;691;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_02_White_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_02_White_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;692;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles;vfx_shockwave
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_01_1s;4;Onde de choc;à vérifier;CPU;mesh;;598;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_01_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;599;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_01_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_02_1s;4;Onde de choc;à vérifier;CPU;mesh;;598;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_02_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;599;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Distortion_02_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles;vfx_shockwave_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Black_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Black_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Black_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Green_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Green_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Green_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Lavender_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Lavender_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Lavender_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;695;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Orange_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Orange_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Orange_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Pink_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Pink_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Pink_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Purple_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Purple_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Purple_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_RGB_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_RGB_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_RGB_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/RGB/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Red_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Red_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Red_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Teal_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Teal_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Teal_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_White_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_White_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_White_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Yellow_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Yellow_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_01_Yellow_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Color_Variation;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_02_White_1s;4;Onde de choc;à vérifier;CPU;mesh;;693;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_02_White_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_02_White_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;694;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves/Particles/Vertical;vfx_shockwave_vertical
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_01_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_01_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_01_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_02_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_02_Big_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Migrate_Project;Vefects;VFX_Shockwave_Vertical_Distortion_02_Small_1s;4;Onde de choc;à vérifier;CPU;mesh;;600;Vefects/Easy_Shockwaves_VFX/VFX/Shockwaves_Distortion/Particles/Vertical;vfx_shockwave_vertical_distortion
+Deeper 5.1;0_CoreGame;NS_Bleed_Status;5;Aura/buff/statut;projet PB;CPU;sprite;;281;0_CoreGame/F_Effects/Claude;ns_bleed_status
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;2570;AdvancedMagicFX12/particles/Niagara;ns_ky_aura
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_dark;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;2465;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_dark
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_fire;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;2567;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_fire
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_ice;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;3059;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_ice
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_shine;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;3215;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_shine
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_water;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;2565;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_water
+Deeper 5.1;AdvancedMagicFX13;NS_ky_auroraAura;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh+light;;3688;AdvancedMagicFX13/Particles/Niagara;ns_ky_auroraaura
+Deeper 5.1;FX_RPGEffects;NS_Preist_Aura;5;Aura/buff/statut;semi-réaliste;CPU;sprite;oui;1576;FX_RPGEffects/ParticlesNiagara/Priest/Aura;ns_preist_aura
+Deeper 5.1;FX_RPGEffects;NS_Priest_Stun;5;Aura/buff/statut;semi-réaliste;CPU;sprite;oui;1320;FX_RPGEffects/ParticlesNiagara/Priest/Stun;ns_priest_stun
+Deeper 5.1;FX_RPGEffects;NS_Status_Confusion;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh;;735;FX_RPGEffects/ParticlesNiagara/StatusEffects/Confusion;ns_status_confusion
+Deeper 5.1;FX_RPGEffects;NS_Status_Magic_Glow;5;Aura/buff/statut;semi-réaliste;CPU;sprite;oui;1208;FX_RPGEffects/ParticlesNiagara/StatusEffects/MagicGlow;ns_status_magic_glow
+Deeper 5.1;FX_RPGEffects;NS_Status_Stun;5;Aura/buff/statut;semi-réaliste;CPU;sprite;oui;762;FX_RPGEffects/ParticlesNiagara/StatusEffects/Stun;ns_status_stun
+Deeper 5.1;FX_RPGEffects;NS_Warrior_Blind;5;Aura/buff/statut;semi-réaliste;CPU;sprite+mesh;oui;816;FX_RPGEffects/ParticlesNiagara/Warrior/Blind;ns_warrior_blind
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Air;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3289;Free_Spells/VFX_Niagara;ns_free_spells_aura_air
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Fire;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3927;Free_Spells/VFX_Niagara;ns_free_spells_aura_fire
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Mana;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3267;Free_Spells/VFX_Niagara;ns_free_spells_aura_mana
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Notes;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3178;Free_Spells/VFX_Niagara;ns_free_spells_aura_notes
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Soul;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;4332;Free_Spells/VFX_Niagara;ns_free_spells_aura_soul
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Air;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3294;Free_Spells/VFX_Niagara;ns_free_spells_buff_air
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Fire;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;3719;Free_Spells/VFX_Niagara;ns_free_spells_buff_fire
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Mana;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;2536;Free_Spells/VFX_Niagara;ns_free_spells_buff_mana
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Notes;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;2597;Free_Spells/VFX_Niagara;ns_free_spells_buff_notes
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Soul;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;oui;4216;Free_Spells/VFX_Niagara;ns_free_spells_buff_soul
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_01;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3625;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_02;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3626;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_03;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3625;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_04;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3627;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_05;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3625;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_06;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3622;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_07;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3616;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_08;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3641;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_09;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3641;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_10;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3640;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_11;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3627;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V1_12;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3625;MeleeWeaponAura_VFX/VFX/V1;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_01;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3724;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_02;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3723;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_03;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3723;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_04;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3746;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_05;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3727;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_06;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3675;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_07;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3717;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_08;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3694;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_09;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3360;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_10;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3665;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_11;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3677;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V2_12;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3672;MeleeWeaponAura_VFX/VFX/V2;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_01;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3669;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_02;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3671;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_03;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3653;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_04;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3691;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_05;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3672;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_06;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3649;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_07;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;4410;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_08;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;4346;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_09;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;4317;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_10;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;4318;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_11;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;4324;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V3_12;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3652;MeleeWeaponAura_VFX/VFX/V3;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_01;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3717;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_02;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3759;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_03;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3714;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_04;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3814;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_05;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3713;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_06;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3764;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_07;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3808;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_08;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3830;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_09;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3756;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_10;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3757;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_11;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3764;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V4_12;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3716;MeleeWeaponAura_VFX/VFX/V4;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_01;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3666;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_02;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3667;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_03;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3667;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_04;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3618;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_05;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3616;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_06;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3616;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_08;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3617;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_09;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3618;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_10;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;oui;3617;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_11;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3619;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_12;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3617;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;MeleeWeaponAura_VFX;NS_StylizedWeapon_V5_7;5;Aura/buff/statut;stylisé;CPU;sprite+ribbon+mesh+light;;3616;MeleeWeaponAura_VFX/VFX/V5;ns_stylizedweapon
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Basic;5;Aura/buff/statut;stylisé;GPU;sprite;;1217;SlashTrail_SoftTofu/Niagara/Basic;ns_aurafx_basic
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_CyberPunk;5;Aura/buff/statut;stylisé;GPU;sprite;;1330;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_aurafx_cyberpunk
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Dark;5;Aura/buff/statut;stylisé;GPU;mesh;;595;SlashTrail_SoftTofu/Niagara/Dark;ns_aurafx_dark
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Distortion;5;Aura/buff/statut;stylisé;GPU;sprite;;778;SlashTrail_SoftTofu/Niagara/Distortion_Only;ns_aurafx_distortion
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Fire;5;Aura/buff/statut;stylisé;GPU;sprite;;1731;SlashTrail_SoftTofu/Niagara/Fire;ns_aurafx_fire
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Ice;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;;1498;SlashTrail_SoftTofu/Niagara/Ice;ns_aurafx_ice
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Lightsaber;5;Aura/buff/statut;stylisé;GPU;sprite;;777;SlashTrail_SoftTofu/Niagara/LightSaber;ns_aurafx_lightsaber
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Matrix;5;Aura/buff/statut;stylisé;GPU;sprite;oui;716;SlashTrail_SoftTofu/Niagara/Matrix;ns_aurafx_matrix
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Music;5;Aura/buff/statut;stylisé;GPU;sprite+ribbon+mesh;oui;1229;SlashTrail_SoftTofu/Niagara/Music;ns_aurafx_music
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Mystic;5;Aura/buff/statut;stylisé;GPU;sprite;oui;2008;SlashTrail_SoftTofu/Niagara/Mystic;ns_aurafx_mystic
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Nature;5;Aura/buff/statut;stylisé;GPU;sprite+ribbon+mesh;oui;1752;SlashTrail_SoftTofu/Niagara/Nature;ns_aurafx_nature
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Sand;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;oui;1325;SlashTrail_SoftTofu/Niagara/Sand;ns_aurafx_sand
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Scifi;5;Aura/buff/statut;stylisé;GPU;sprite;;1190;SlashTrail_SoftTofu/Niagara/Scifi;ns_aurafx_scifi
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Water;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;oui;1486;SlashTrail_SoftTofu/Niagara/Water;ns_aurafx_water
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Wind;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;;1184;SlashTrail_SoftTofu/Niagara/Wind;ns_aurafx_wind
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_CyberPunk;5;Aura/buff/statut;stylisé;GPU;sprite;oui;1407;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_sword_cyberpunk
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Dark;5;Aura/buff/statut;stylisé;GPU;sprite;;1359;SlashTrail_SoftTofu/Niagara/Dark;ns_sword_dark
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Fire;5;Aura/buff/statut;stylisé;GPU;sprite;;1793;SlashTrail_SoftTofu/Niagara/Fire;ns_sword_fire
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Ice;5;Aura/buff/statut;stylisé;GPU;sprite;;686;SlashTrail_SoftTofu/Niagara/Ice;ns_sword_ice
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Lightning;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;oui;1061;SlashTrail_SoftTofu/Niagara/Lightning;ns_sword_lightning
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Matrix;5;Aura/buff/statut;stylisé;GPU;sprite;oui;610;SlashTrail_SoftTofu/Niagara/Matrix;ns_sword_matrix
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Music;5;Aura/buff/statut;stylisé;GPU;sprite+ribbon+mesh;oui;725;SlashTrail_SoftTofu/Niagara/Music;ns_sword_music
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Mystic;5;Aura/buff/statut;stylisé;GPU;sprite;oui;1780;SlashTrail_SoftTofu/Niagara/Mystic;ns_sword_mystic
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Nature;5;Aura/buff/statut;stylisé;GPU;sprite+ribbon+mesh;oui;1598;SlashTrail_SoftTofu/Niagara/Nature;ns_sword_nature
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Sand;5;Aura/buff/statut;stylisé;GPU;sprite;oui;1236;SlashTrail_SoftTofu/Niagara/Sand;ns_sword_sand
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Scifi;5;Aura/buff/statut;stylisé;GPU;sprite;oui;2064;SlashTrail_SoftTofu/Niagara/Scifi;ns_sword_scifi
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Water;5;Aura/buff/statut;stylisé;GPU;sprite;oui;1350;SlashTrail_SoftTofu/Niagara/Water;ns_sword_water
+Migrate_Project;SlashTrail_SoftTofu;NS_Sword_Wind;5;Aura/buff/statut;stylisé;GPU;sprite+mesh;;675;SlashTrail_SoftTofu/Niagara/Wind;ns_sword_wind
+Deeper 5.1;sA_Megapack_v1;NS_Aura;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;;2522;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aura
+Deeper 5.1;sA_Megapack_v1;NS_Aura_perma;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;;2047;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aura_perma
+Deeper 5.1;sA_Megapack_v1;NS_Energy;5;Aura/buff/statut;stylisé;CPU;mesh;;2337;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_1;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;;1430;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_1;5;Aura/buff/statut;stylisé;CPU;mesh;;2311;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_2;5;Aura/buff/statut;stylisé;CPU;mesh;;772;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_2;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;;1414;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_3;5;Aura/buff/statut;stylisé;CPU;sprite+mesh;;1787;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_4;5;Aura/buff/statut;stylisé;CPU;mesh;;2340;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;sA_Megapack_v1;NS_Energy_5;5;Aura/buff/statut;stylisé;CPU;mesh;;1954;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_energy
+Deeper 5.1;0_CoreGame;NS_Blade_Trail;6;Slash;projet PB;CPU;sprite+ribbon;;481;0_CoreGame/F_Effects/Claude;ns_blade_trail
+Deeper 5.1;0_CoreGame;NS_Slash_Arc;6;Slash;projet PB;CPU;ribbon;;325;0_CoreGame/F_Effects/Claude;ns_slash_arc
+Deeper 5.1;0_CoreGame;NS_Sword_Trail;6;Slash;projet PB;CPU;ribbon;;412;0_CoreGame/F_Effects/Claude;ns_sword_trail
+Deeper 5.1;AdvancedMagicFX13;NS_ky_cross;6;Slash;semi-réaliste;CPU;sprite+mesh+light;oui;7685;AdvancedMagicFX13/Particles/Niagara;ns_ky_cross
+Deeper 5.1;AdvancedMagicFX13;NS_ky_cutter1;6;Slash;semi-réaliste;CPU;sprite;oui;1550;AdvancedMagicFX13/Particles/Niagara;ns_ky_cutter
+Deeper 5.1;AdvancedMagicFX13;NS_ky_cutter2;6;Slash;semi-réaliste;CPU;sprite+mesh;oui;3881;AdvancedMagicFX13/Particles/Niagara;ns_ky_cutter
+Deeper 5.1;AdvancedMagicFX13;NS_ky_hit_slash;6;Slash;semi-réaliste;CPU;sprite+light;oui;2355;AdvancedMagicFX13/Particles/Niagara;ns_ky_hit_slash
+Deeper 5.1;AdvancedMagicFX13;NS_ky_stab;6;Slash;semi-réaliste;CPU;sprite+mesh+light;;3369;AdvancedMagicFX13/Particles/Niagara;ns_ky_stab
+Deeper 5.1;AdvancedMagicFX13;NS_ky_stab_2;6;Slash;semi-réaliste;CPU;sprite+mesh+light;;2721;AdvancedMagicFX13/Particles/Niagara;ns_ky_stab
+Deeper 5.1;FX_RPGEffects;NS_Warrior_Spin;6;Slash;semi-réaliste;CPU;sprite+mesh;;1153;FX_RPGEffects/ParticlesNiagara/Warrior/Spin;ns_warrior_spin
+Deeper 5.1;FX_RPGEffects;NS_Warrior_Swipe;6;Slash;semi-réaliste;CPU;mesh;;316;FX_RPGEffects/ParticlesNiagara/Warrior/Swipe;ns_warrior_swipe
+Deeper 5.1;Hack_And_Slash_FX;NS_Claws;6;Slash;stylisé;CPU;mesh;;3341;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_claws
+Deeper 5.1;Hack_And_Slash_FX;NS_Claws_Floor;6;Slash;stylisé;GPU;sprite+mesh;oui;2244;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_claws_floor
+Deeper 5.1;Hack_And_Slash_FX;NS_Claws_Impact;6;Slash;stylisé;GPU;sprite+mesh+light;;3817;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_claws_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Curse_Slash;6;Slash;stylisé;GPU;sprite+mesh;oui;2864;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_curse_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Curse_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;;3102;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_curse_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Cyber_Slash;6;Slash;stylisé;GPU;sprite+mesh;;3606;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_cyber_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Cyber_Slash_Impact;6;Slash;stylisé;GPU;sprite+mesh+light;;6268;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_cyber_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Demon_Slash;6;Slash;stylisé;GPU;sprite+mesh+light;oui;5605;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_demon_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Demon_Slash_2;6;Slash;stylisé;GPU;sprite+mesh+light;oui;3246;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_demon_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Demon_Slash_Impact;6;Slash;stylisé;GPU;sprite;oui;2230;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_demon_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Fire_Slash;6;Slash;stylisé;GPU;sprite+mesh;oui;3885;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_fire_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Fire_Slash_2;6;Slash;stylisé;GPU;sprite+mesh;oui;3999;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_fire_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Fire_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;;2797;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_fire_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Holy_Slash;6;Slash;stylisé;GPU;sprite+mesh;;2155;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_holy_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Holy_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;;3049;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_holy_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Lightning_Slash;6;Slash;stylisé;GPU;sprite+mesh+light;oui;6280;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_lightning_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Lightning_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;oui;3716;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_lightning_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Nature_Slash;6;Slash;stylisé;GPU;sprite+mesh;oui;4350;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_nature_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Nature_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;;2169;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_nature_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Prestige_Slash;6;Slash;stylisé;GPU;sprite+mesh+light;;7025;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_prestige_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Prestige_Slash_Impact;6;Slash;stylisé;GPU;sprite+light;;7812;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_prestige_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Sakura_Slash;6;Slash;stylisé;GPU;sprite+mesh;oui;3675;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_sakura_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Sakura_Slash_2;6;Slash;stylisé;GPU;sprite+mesh;oui;3731;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_sakura_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Sakura_Slash_Impact_2;6;Slash;stylisé;GPU;sprite+light;;5214;Hack_And_Slash_FX/VFX_Niagara/Impacts;ns_sakura_slash_impact
+Deeper 5.1;Hack_And_Slash_FX;NS_Slash_Down;6;Slash;stylisé;CPU;mesh;;1236;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_slash_down
+Deeper 5.1;Hack_And_Slash_FX;NS_Wind_SlashEdge_Grey;6;Slash;stylisé;GPU;sprite+mesh;oui;1218;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_wind_slashedge
+Deeper 5.1;Hack_And_Slash_FX;NS_Wind_SlashEdge_White;6;Slash;stylisé;GPU;sprite+mesh;oui;1220;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_wind_slashedge
+Deeper 5.1;Hack_And_Slash_FX;NS_Wind_Slash_2_Full;6;Slash;stylisé;GPU;sprite+mesh;oui;2084;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_wind_slash_2_full
+Deeper 5.1;Hack_And_Slash_FX;NS_Wind_Slash_3;6;Slash;stylisé;GPU;sprite+mesh;oui;1345;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_wind_slash
+Deeper 5.1;Hack_And_Slash_FX;NS_Wind_Slash_4_Edge;6;Slash;stylisé;GPU;sprite+mesh;oui;1349;Hack_And_Slash_FX/VFX_Niagara/Slashes;ns_wind_slash_4_edge
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Basic;6;Slash;stylisé;GPU;sprite+ribbon;;254;SlashTrail_SoftTofu/Niagara/Basic;ns_slashtrail_basic
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Basic_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;253;SlashTrail_SoftTofu/Niagara/Basic;ns_slashtrail_basic_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_CyberPunk;6;Slash;stylisé;GPU;sprite+ribbon;;1062;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_slashtrail_cyberpunk
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_CyberPunk_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;1063;SlashTrail_SoftTofu/Niagara/Cyberpunk;ns_slashtrail_cyberpunk_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Dark;6;Slash;stylisé;GPU;sprite+ribbon;;678;SlashTrail_SoftTofu/Niagara/Dark;ns_slashtrail_dark
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Dark_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;679;SlashTrail_SoftTofu/Niagara/Dark;ns_slashtrail_dark_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Distortion_Only;6;Slash;stylisé;GPU;sprite+ribbon;;260;SlashTrail_SoftTofu/Niagara/Distortion_Only;ns_slashtrail_distortion_only
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Distortion_Only_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;260;SlashTrail_SoftTofu/Niagara/Distortion_Only;ns_slashtrail_distortion_only_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Fire;6;Slash;stylisé;GPU;sprite+ribbon;oui;1089;SlashTrail_SoftTofu/Niagara/Fire;ns_slashtrail_fire
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Fire_Loop;6;Slash;stylisé;GPU;sprite+ribbon;oui;1078;SlashTrail_SoftTofu/Niagara/Fire;ns_slashtrail_fire_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Ice;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;1218;SlashTrail_SoftTofu/Niagara/Ice;ns_slashtrail_ice
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Ice_Loop;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;1219;SlashTrail_SoftTofu/Niagara/Ice;ns_slashtrail_ice_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_LightSaber;6;Slash;stylisé;GPU;sprite+ribbon;;246;SlashTrail_SoftTofu/Niagara/LightSaber;ns_slashtrail_lightsaber
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_LightSaber_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;246;SlashTrail_SoftTofu/Niagara/LightSaber;ns_slashtrail_lightsaber_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Lightning;6;Slash;stylisé;GPU;sprite+ribbon;oui;1115;SlashTrail_SoftTofu/Niagara/Lightning;ns_slashtrail_lightning
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Lightning_Loop;6;Slash;stylisé;GPU;sprite+ribbon;oui;1115;SlashTrail_SoftTofu/Niagara/Lightning;ns_slashtrail_lightning_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Matrix;6;Slash;stylisé;GPU;sprite+ribbon;oui;739;SlashTrail_SoftTofu/Niagara/Matrix;ns_slashtrail_matrix
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Matrix_Loop;6;Slash;stylisé;GPU;sprite+ribbon;oui;739;SlashTrail_SoftTofu/Niagara/Matrix;ns_slashtrail_matrix_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Music;6;Slash;stylisé;GPU;sprite+ribbon+mesh;oui;671;SlashTrail_SoftTofu/Niagara/Music;ns_slashtrail_music
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Music_Loop;6;Slash;stylisé;GPU;sprite+ribbon+mesh;oui;675;SlashTrail_SoftTofu/Niagara/Music;ns_slashtrail_music_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Mystic;6;Slash;stylisé;GPU;sprite+ribbon;;255;SlashTrail_SoftTofu/Niagara/Mystic;ns_slashtrail_mystic
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Mystic_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;255;SlashTrail_SoftTofu/Niagara/Mystic;ns_slashtrail_mystic_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Nature;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;1282;SlashTrail_SoftTofu/Niagara/Nature;ns_slashtrail_nature
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Nature_Loop;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;1282;SlashTrail_SoftTofu/Niagara/Nature;ns_slashtrail_nature_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Sand_;6;Slash;stylisé;GPU;sprite+ribbon+mesh;oui;1404;SlashTrail_SoftTofu/Niagara/Sand;ns_slashtrail_sand_
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Sand_Loop;6;Slash;stylisé;GPU;sprite+ribbon+mesh;oui;1405;SlashTrail_SoftTofu/Niagara/Sand;ns_slashtrail_sand_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Scifi;6;Slash;stylisé;GPU;sprite+ribbon;;318;SlashTrail_SoftTofu/Niagara/Scifi;ns_slashtrail_scifi
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Scifi_Loop;6;Slash;stylisé;GPU;sprite+ribbon;;317;SlashTrail_SoftTofu/Niagara/Scifi;ns_slashtrail_scifi_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Water;6;Slash;stylisé;GPU;sprite+ribbon;oui;1063;SlashTrail_SoftTofu/Niagara/Water;ns_slashtrail_water
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Water_Loop;6;Slash;stylisé;GPU;sprite+ribbon;oui;1062;SlashTrail_SoftTofu/Niagara/Water;ns_slashtrail_water_loop
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_Wind;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;669;SlashTrail_SoftTofu/Niagara/Wind;ns_slashtrail_wind
+Migrate_Project;SlashTrail_SoftTofu;NS_SlashTrail_WindNS_SlashTrail_Water_Loop;6;Slash;stylisé;GPU;sprite+ribbon+mesh;;670;SlashTrail_SoftTofu/Niagara/Wind;ns_slashtrail_windns_slashtrail_water_loop
+Deeper 5.1;0_CoreGame;NS_Arrow_Trail;7;Projectile/traînée/tir;projet PB;CPU;mesh;;363;0_CoreGame/F_Effects/Claude;ns_arrow_trail
+Deeper 5.1;0_CoreGame;N_Targeting_Arrow;7;Projectile/traînée/tir;projet PB;CPU;ribbon;;584;0_CoreGame/I_Interface/Interfaces_Elements;n_targeting_arrow
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3152;AdvancedMagicFX12/particles/Niagara;ns_ky_shot
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_dark;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3283;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_dark
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_fire;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3156;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_fire
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_ice;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3840;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_ice
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_shine;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3338;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_shine
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_thunder;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3196;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_thunder
+Deeper 5.1;AdvancedMagicFX12;NS_ky_shot_water;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3239;AdvancedMagicFX12/particles/Niagara;ns_ky_shot_water
+Deeper 5.1;AdvancedMagicFX13;NS_ky_stabShot;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;3130;AdvancedMagicFX13/Particles/Niagara;ns_ky_stabshot
+Deeper 5.1;AdvancedMagicFX13;NS_ky_stabShot2;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;oui;6448;AdvancedMagicFX13/Particles/Niagara;ns_ky_stabshot
+Deeper 5.1;FX_RPGEffects;NS_Archer_Arrow;7;Projectile/traînée/tir;semi-réaliste;CPU;mesh;;896;FX_RPGEffects/ParticlesNiagara/Archer/Arrow;ns_archer_arrow
+Deeper 5.1;FX_RPGEffects;NS_Archer_Arrow_Fire;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;911;FX_RPGEffects/ParticlesNiagara/Archer/ArrowFire;ns_archer_arrow_fire
+Deeper 5.1;FX_RPGEffects;NS_Archer_Arrow_Hail;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;2437;FX_RPGEffects/ParticlesNiagara/Archer/ArrowHail;ns_archer_arrow_hail
+Deeper 5.1;FX_RPGEffects;NS_Archer_Arrow_Hail_Burst;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;2347;FX_RPGEffects/ParticlesNiagara/Archer/ArrowHailBurst;ns_archer_arrow_hail_burst
+Deeper 5.1;FX_RPGEffects;NS_Archer_Multishot;7;Projectile/traînée/tir;semi-réaliste;CPU;mesh;;806;FX_RPGEffects/ParticlesNiagara/Archer/Multishot;ns_archer_multishot
+Deeper 5.1;FX_RPGEffects;NS_Archer_Multishot_Burst;7;Projectile/traînée/tir;semi-réaliste;CPU;mesh;;832;FX_RPGEffects/ParticlesNiagara/Archer/MultishotBurst;ns_archer_multishot_burst
+Deeper 5.1;FX_RPGEffects;NS_Archer_Multishot_Fire;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;1277;FX_RPGEffects/ParticlesNiagara/Archer/MultiShotFire;ns_archer_multishot_fire
+Deeper 5.1;FX_RPGEffects;NS_Archer_Multishot_Fire_Burst;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;1221;FX_RPGEffects/ParticlesNiagara/Archer/MultiShotFireBurst;ns_archer_multishot_fire_burst
+Deeper 5.1;FX_RPGEffects;NS_Archer_Multishot_Radial;7;Projectile/traînée/tir;semi-réaliste;CPU;mesh;;921;FX_RPGEffects/ParticlesNiagara/Archer/Multishot_Radial;ns_archer_multishot_radial
+Deeper 5.1;FX_RPGEffects;NS_Mage_Fireball;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;1203;FX_RPGEffects/ParticlesNiagara/Mage/Fireball;ns_mage_fireball
+Deeper 5.1;FX_RPGEffects;NS_Mage_LIghtning_Bolt;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;oui;2018;FX_RPGEffects/ParticlesNiagara/Mage/LightningBolt;ns_mage_lightning_bolt
+Deeper 5.1;FX_RPGEffects;NS_Mage_MagicBolt;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite;oui;761;FX_RPGEffects/ParticlesNiagara/Mage/MagicBolt;ns_mage_magicbolt
+Deeper 5.1;FX_RPGEffects;NS_Mage_MagicMissle;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite;oui;2037;FX_RPGEffects/ParticlesNiagara/Mage/MagicMissle;ns_mage_magicmissle
+Deeper 5.1;FX_RPGEffects;NS_Targeting_Arrow;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite;;382;FX_RPGEffects/ParticlesNiagara/TargetingDecals;ns_targeting_arrow
+Deeper 5.1;FX_RPGEffects;NS_Warrior_ThrowingAxe;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh;;1162;FX_RPGEffects/ParticlesNiagara/Warrior/ThrowingAxe;ns_warrior_throwingaxe
+Deeper 5.1;FX_VarietyPack;NS_ky_shotShockwave;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;2718;FX_VarietyPack/Particles;ns_ky_shotshockwave
+Deeper 5.1;FX_VarietyPack;NS_ky_shotShockwave1;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;2402;FX_VarietyPack/Particles;ns_ky_shotshockwave
+Deeper 5.1;FX_VarietyPack;NS_ky_shotShockwave_v2;7;Projectile/traînée/tir;semi-réaliste;CPU;sprite+mesh+light;;2668;FX_VarietyPack/Particles;ns_ky_shotshockwave
+Deeper 5.1;sA_Megapack_v1;NS_AR_Muzzleflash_1_INFINITE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2163;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_ar_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_AR_Muzzleflash_1_ONCE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2895;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_ar_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_AR_Muzzleflash_2_INFINITE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2052;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_ar_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_AR_Muzzleflash_2_ONCE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2061;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_ar_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_ArrowAttack;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;1422;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_arrowattack
+Deeper 5.1;sA_Megapack_v1;NS_ArrowAttack1;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;903;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_arrowattack
+Deeper 5.1;sA_Megapack_v1;NS_BulletTrail_1;7;Projectile/traînée/tir;stylisé;CPU;ribbon;;827;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_bullettrail
+Deeper 5.1;sA_Megapack_v1;NS_BulletTrail_1_b;7;Projectile/traînée/tir;stylisé;CPU;ribbon;;726;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_bullettrail_1_b
+Deeper 5.1;sA_Megapack_v1;NS_BulletTrail_2;7;Projectile/traînée/tir;stylisé;CPU;ribbon+mesh;;1267;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_bullettrail
+Deeper 5.1;sA_Megapack_v1;NS_BulletTrail_3;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon;;1313;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_bullettrail
+Deeper 5.1;sA_Megapack_v1;NS_ENERGY_Muzzleflash_2_ONCE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;1400;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_energy_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_Energy_Muzzleflash_1_INFINITE;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;1400;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_energy_muzzleflash
+Deeper 5.1;sA_Megapack_v1;NS_ExplosiveArrowAttack2;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;1270;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_explosivearrowattack
+Deeper 5.1;sA_Megapack_v1;NS_GRENADE_RibbonTrail;7;Projectile/traînée/tir;stylisé;CPU;ribbon;;642;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_grenade_ribbontrail
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;4470;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_2;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;5093;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_3;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;5000;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_4;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;5122;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_5;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;5231;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_6;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2322;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Muzzle_7;7;Projectile/traînée/tir;stylisé;CPU;sprite;oui;3243;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Projectile;7;Projectile/traînée/tir;stylisé;CPU;ribbon+mesh;;1166;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_projectile
+Deeper 5.1;sA_Megapack_v1;NS_Projectile1_Small;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;2862;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile1
+Deeper 5.1;sA_Megapack_v1;NS_Projectile2_Small;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;3125;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile2
+Deeper 5.1;sA_Megapack_v1;NS_Projectile3_Small;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;4102;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile3
+Deeper 5.1;sA_Megapack_v1;NS_Projectile3_Small_2;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;3987;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile3
+Deeper 5.1;sA_Megapack_v1;NS_Projectile4_Small;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;3751;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile4
+Deeper 5.1;sA_Megapack_v1;NS_Projectile5;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon+mesh;;4812;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile
+Deeper 5.1;sA_Megapack_v1;NS_Projectile6;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;1715;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile
+Deeper 5.1;sA_Megapack_v1;NS_Projectile7;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;2317;sA_Megapack_v1/sA_Projectilevfx/Vfx/Fx/Niagara_Systems;ns_projectile
+Deeper 5.1;sA_Megapack_v1;NS_Projectile_Hit;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;3108;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_projectile_hit
+Deeper 5.1;sA_Megapack_v1;NS_ROCKET_Muzzle;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;3416;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_rocket_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_ROCKET_Trail;7;Projectile/traînée/tir;stylisé;CPU;sprite+ribbon;oui;2507;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_rocket_trail
+Deeper 5.1;sA_Megapack_v1;NS_SNIPER_Muzzle;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;;2193;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_sniper_muzzle
+Deeper 5.1;sA_Megapack_v1;NS_Thorn_Projectile;7;Projectile/traînée/tir;stylisé;CPU;sprite+mesh;oui;1431;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_thorn_projectile
+Deeper 5.1;AdvancedMagicFX13;NS_ky_burstBall1;8;Explosion;semi-réaliste;CPU;sprite+light;oui;5458;AdvancedMagicFX13/Particles/Niagara;ns_ky_burstball
+Deeper 5.1;AdvancedMagicFX13;NS_ky_burstBall2;8;Explosion;semi-réaliste;CPU;sprite+light;oui;4185;AdvancedMagicFX13/Particles/Niagara;ns_ky_burstball
+Deeper 5.1;AdvancedMagicFX13;NS_ky_explosion1;8;Explosion;semi-réaliste;CPU;sprite+mesh+light;;2348;AdvancedMagicFX13/Particles/Niagara;ns_ky_explosion
+Deeper 5.1;AdvancedMagicFX13;NS_ky_explosion2;8;Explosion;semi-réaliste;CPU;sprite+ribbon+mesh+light;;6812;AdvancedMagicFX13/Particles/Niagara;ns_ky_explosion
+Deeper 5.1;AdvancedMagicFX13;NS_ky_explosion3;8;Explosion;semi-réaliste;CPU;sprite+ribbon+mesh+light;;6571;AdvancedMagicFX13/Particles/Niagara;ns_ky_explosion
+Deeper 5.1;FX_VarietyPack;NS_ky_explosion;8;Explosion;semi-réaliste;CPU;sprite+mesh+light;;2581;FX_VarietyPack/Particles;ns_ky_explosion
+Migrate_Project;Free_Spells;NS_Free_Spells_Explosion;8;Explosion;stylisé;CPU;sprite+mesh;oui;5196;Free_Spells/VFX_Niagara;ns_free_spells_explosion
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Explosion_1;8;Explosion;stylisé;CPU;sprite+mesh;oui;7515;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_explosion
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Explosion_2;8;Explosion;stylisé;CPU;sprite+mesh;oui;7033;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_explosion
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Meteor_1;8;Explosion;stylisé;CPU;sprite+mesh;oui;7573;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_meteor
+Deeper 5.1;sA_Megapack_v1;NS_Explossion;8;Explosion;stylisé;CPU;sprite;oui;2122;sA_Megapack_v1/sA_ShootingVfxPack/FX/NiagaraSystems;ns_explossion
+Deeper 5.1;0_CoreGame;NS_Trail_Feu;9;Feu;projet PB;CPU;ribbon;;386;0_CoreGame/F_Effects/Claude/Elements;ns_trail_feu
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_fire;9;Feu;semi-réaliste;CPU;ribbon;;700;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_fire
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_fireDust;9;Feu;semi-réaliste;CPU;sprite;;915;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_firedust
+Deeper 5.1;AdvancedMagicFX13;NS_ky_fireStorm;9;Feu;semi-réaliste;CPU;sprite+mesh+light;;4316;AdvancedMagicFX13/Particles/Niagara;ns_ky_firestorm
+Deeper 5.1;sA_Megapack_v1;NS_Flame_Single;9;Feu;stylisé;CPU;sprite;oui;948;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_flame_single
+Deeper 5.1;sA_Megapack_v1;NS_Flame_Trail;9;Feu;stylisé;CPU;sprite;oui;1553;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_flame_trail
+Deeper 5.1;AdvancedMagicFX13;NS_ky_heal1;10;Soin;semi-réaliste;CPU;sprite+mesh+light;oui;3564;AdvancedMagicFX13/Particles/Niagara;ns_ky_heal
+Deeper 5.1;AdvancedMagicFX13;NS_ky_heal2;10;Soin;semi-réaliste;CPU;sprite+mesh+light;oui;4541;AdvancedMagicFX13/Particles/Niagara;ns_ky_heal
+Deeper 5.1;FX_RPGEffects;NS_Preist_Heal_Over_Time;10;Soin;semi-réaliste;CPU;sprite;oui;1254;FX_RPGEffects/ParticlesNiagara/Priest/HealOverTime;ns_preist_heal_over_time
+Deeper 5.1;FX_RPGEffects;NS_Preist_Heal_Over_Time_3D;10;Soin;semi-réaliste;CPU;sprite+mesh;oui;1108;FX_RPGEffects/ParticlesNiagara/Priest/HealOverTime;ns_preist_heal_over_time_3d
+Deeper 5.1;FX_RPGEffects;NS_Priest_Heal_Burst;10;Soin;semi-réaliste;CPU;sprite+mesh;oui;2440;FX_RPGEffects/ParticlesNiagara/Priest/HealBurst;ns_priest_heal_burst
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Healing;10;Soin;stylisé;CPU;sprite+mesh;oui;3121;Free_Spells/VFX_Niagara;ns_free_spells_aura_healing
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Healing;10;Soin;stylisé;CPU;sprite+mesh;oui;3224;Free_Spells/VFX_Niagara;ns_free_spells_buff_healing
+Deeper 5.1;sA_Megapack_v1;NS_Healing_1;10;Soin;stylisé;CPU;mesh;;785;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_healing
+Deeper 5.1;sA_Megapack_v1;NS_Healing_2;10;Soin;stylisé;CPU;mesh;;1176;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_healing
+Deeper 5.1;sA_Megapack_v1;NS_Healing_3;10;Soin;stylisé;CPU;mesh;;1314;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_healing
+Deeper 5.1;FX_RPGEffects;NS_Mage_Fire_Shield;11;Bouclier;semi-réaliste;CPU;sprite+mesh;oui;1244;FX_RPGEffects/ParticlesNiagara/Mage/Fireshield;ns_mage_fire_shield
+Deeper 5.1;FX_RPGEffects;NS_Preist_Shield;11;Bouclier;semi-réaliste;CPU;sprite+mesh;oui;1077;FX_RPGEffects/ParticlesNiagara/Priest/Shield;ns_preist_shield
+Deeper 5.1;sA_Megapack_v1;NS_Shield;11;Bouclier;stylisé;CPU;sprite+mesh;;750;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_shield
+Deeper 5.1;sA_Megapack_v1;NS_Shield_2;11;Bouclier;stylisé;CPU;sprite+mesh;;1170;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_shield
+Deeper 5.1;sA_Megapack_v1;NS_Shield_3;11;Bouclier;stylisé;CPU;sprite+mesh;;1540;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_shield
+Deeper 5.1;BlinkAndDashVFX;NS_BlinkWaterMagic;12;Portail/téléport/blink;stylisé;GPU;sprite;oui;5576;BlinkAndDashVFX/VFX_Niagara;ns_blinkwatermagic
+Deeper 5.1;BlinkAndDashVFX;NS_Blink_DarkMagic;12;Portail/téléport/blink;stylisé;GPU;sprite;oui;5440;BlinkAndDashVFX/VFX_Niagara;ns_blink_darkmagic
+Deeper 5.1;BlinkAndDashVFX;NS_Blink_DarkRed_Enrage;12;Portail/téléport/blink;stylisé;GPU;sprite;oui;3993;BlinkAndDashVFX/VFX_Niagara;ns_blink_darkred_enrage
+Deeper 5.1;BlinkAndDashVFX;NS_Blink_Fire;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;5406;BlinkAndDashVFX/VFX_Niagara;ns_blink_fire
+Deeper 5.1;BlinkAndDashVFX;NS_Blink_Psionic;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;;4447;BlinkAndDashVFX/VFX_Niagara;ns_blink_psionic
+Deeper 5.1;BlinkAndDashVFX;NS_Curse_Blink;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;4422;BlinkAndDashVFX/VFX_Niagara;ns_curse_blink
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Fire;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;4037;BlinkAndDashVFX/VFX_Niagara;ns_dash_fire
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Ghost;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;4746;BlinkAndDashVFX/VFX_Niagara;ns_dash_ghost
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Mana;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;4680;BlinkAndDashVFX/VFX_Niagara;ns_dash_mana
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Mana_2;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;2994;BlinkAndDashVFX/VFX_Niagara;ns_dash_mana
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Paladin;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;;5933;BlinkAndDashVFX/VFX_Niagara;ns_dash_paladin
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Vampire;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;oui;4896;BlinkAndDashVFX/VFX_Niagara;ns_dash_vampire
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Wind;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;;4839;BlinkAndDashVFX/VFX_Niagara;ns_dash_wind
+Deeper 5.1;BlinkAndDashVFX;NS_Dash_Wind1;12;Portail/téléport/blink;stylisé;GPU;sprite+mesh;;2446;BlinkAndDashVFX/VFX_Niagara;ns_dash_wind
+Deeper 5.1;FX_RPGEffects;NS_Status_Teleport_Burst;12;Portail/téléport/blink;semi-réaliste;CPU;sprite+mesh;oui;1586;FX_RPGEffects/ParticlesNiagara/StatusEffects/TeleportBurst;ns_status_teleport_burst
+Deeper 5.1;FX_RPGEffects;NS_Status_Teleport_Portal;12;Portail/téléport/blink;semi-réaliste;CPU;sprite+mesh;oui;1033;FX_RPGEffects/ParticlesNiagara/StatusEffects/TeleportPortal;ns_status_teleport_portal
+Deeper 5.1;FX_RPGEffects;NS_Mage_EnergyBeam;13;Rayon/laser;semi-réaliste;CPU;sprite;oui;1465;FX_RPGEffects/ParticlesNiagara/Mage/EnergyBeam;ns_mage_energybeam
+Deeper 5.1;FX_RPGEffects;NS_Priest_Beam;13;Rayon/laser;semi-réaliste;CPU;sprite;;1162;FX_RPGEffects/ParticlesNiagara/Priest/Beam;ns_priest_beam
+Deeper 5.1;sA_Megapack_v1;NS_Ray;13;Rayon/laser;stylisé;CPU;sprite+ribbon+mesh;;3258;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Ray_1;13;Rayon/laser;stylisé;CPU;ribbon+mesh;;2091;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Ray_2;13;Rayon/laser;stylisé;CPU;ribbon+mesh;;2360;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Ray_3;13;Rayon/laser;stylisé;CPU;ribbon+mesh;;1449;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Ray_4;13;Rayon/laser;stylisé;CPU;sprite+ribbon+mesh;;3076;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Ray_5;13;Rayon/laser;stylisé;CPU;sprite+ribbon+mesh;;3197;sA_Megapack_v1/sA_Rayvfx/Fx/NiagaraSystems;ns_ray
+Deeper 5.1;sA_Megapack_v1;NS_Snow_Spray;13;Rayon/laser;stylisé;CPU;sprite+mesh;oui;2041;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_snow_spray
+Deeper 5.1;AdvancedMagicFX12;NS_ky_aura_thunder;14;Éclair;semi-réaliste;CPU;sprite+mesh+light;;2456;AdvancedMagicFX12/particles/Niagara;ns_ky_aura_thunder
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_thunder;14;Éclair;semi-réaliste;CPU;ribbon;;661;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_thunder
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_thunderDust;14;Éclair;semi-réaliste;CPU;sprite;;783;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_thunderdust
+Deeper 5.1;AdvancedMagicFX13;NS_ky_thunderStorm;14;Éclair;semi-réaliste;CPU;sprite+ribbon+mesh+light;oui;4037;AdvancedMagicFX13/Particles/Niagara;ns_ky_thunderstorm
+Deeper 5.1;FX_RPGEffects;NS_Mage_LIghtningShield;14;Éclair;semi-réaliste;CPU;sprite+mesh;oui;978;FX_RPGEffects/ParticlesNiagara/Mage/LightningShield;ns_mage_lightningshield
+Migrate_Project;Free_Spells;NS_Free_Spells_Aura_Lightning;14;Éclair;stylisé;CPU;sprite+mesh;oui;3715;Free_Spells/VFX_Niagara;ns_free_spells_aura_lightning
+Migrate_Project;Free_Spells;NS_Free_Spells_Buff_Lightning;14;Éclair;stylisé;CPU;sprite;oui;3458;Free_Spells/VFX_Niagara;ns_free_spells_buff_lightning
+Migrate_Project;SlashTrail_SoftTofu;NS_AuraFX_Lightning;14;Éclair;stylisé;GPU;sprite;oui;1119;SlashTrail_SoftTofu/Niagara/Lightning;ns_aurafx_lightning
+Deeper 5.1;FX_RPGEffects;NS_Priest_AoE_Stun;15;Cercle magique/ciblage;semi-réaliste;CPU;sprite+mesh;oui;1751;FX_RPGEffects/ParticlesNiagara/Priest/AoEStun;ns_priest_aoe_stun
+Deeper 5.1;FX_RPGEffects;NS_Targeting_Arc;15;Cercle magique/ciblage;semi-réaliste;CPU;sprite;;381;FX_RPGEffects/ParticlesNiagara/TargetingDecals;ns_targeting_arc
+Deeper 5.1;FX_RPGEffects;NS_Targeting_Circle;15;Cercle magique/ciblage;semi-réaliste;CPU;sprite;;298;FX_RPGEffects/ParticlesNiagara/TargetingDecals;ns_targeting_circle
+Deeper 5.1;FX_RPGEffects;NS_Targeting_Player_Movement;15;Cercle magique/ciblage;semi-réaliste;CPU;sprite;;614;FX_RPGEffects/ParticlesNiagara/TargetingDecals;ns_targeting_player_movement
+Deeper 5.1;FX_RPGEffects;NS_Targeting_Player_Select;15;Cercle magique/ciblage;semi-réaliste;CPU;sprite;;370;FX_RPGEffects/ParticlesNiagara/TargetingDecals;ns_targeting_player_select
+Migrate_Project;Free_Spells;NS_Free_Spells_Circle;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;oui;3777;Free_Spells/VFX_Niagara;ns_free_spells_circle
+Deeper 5.1;sA_Megapack_v1;NS_AOE_ATTACK_3;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;oui;4167;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Attack_1;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;;2143;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Attack_1_InfMode;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;;2185;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack_1_infmode
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Attack_2;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;;2403;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Attack_2_WallMode;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;;2265;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack_2_wallmode
+Deeper 5.1;sA_Megapack_v1;NS_AOE_Attack_4;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;;1327;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_aoe_attack
+Deeper 5.1;sA_Megapack_v1;NS_Aoe;15;Cercle magique/ciblage;stylisé;CPU;sprite+mesh;oui;3887;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_aoe
+Deeper 5.1;0_CoreGame;NS_CoinBurst;16;Pickup;projet PB;CPU;mesh+light;;489;0_CoreGame/Z_Archive/Ancien_jeu/BP_Loot;ns_coinburst
+Deeper 5.1;0_CoreGame;NS_CoinBurst_2;16;Pickup;projet PB;CPU;mesh+light;;490;0_CoreGame/Z_Archive/Ancien_jeu/BP_Loot;ns_coinburst
+Deeper 5.1;0_CoreGame;NS_Pickup_6;16;Pickup;projet PB;CPU;sprite+mesh;oui;717;0_CoreGame/Z_Archive/Ancien_jeu/BP_Loot;ns_pickup
+Deeper 5.1;FX_RPGEffects;NS_Status_ItemHighlight;16;Pickup;semi-réaliste;CPU;sprite;oui;940;FX_RPGEffects/ParticlesNiagara/StatusEffects/ItemHighlight;ns_status_itemhighlight
+Deeper 5.1;sA_Megapack_v1;NS_CoinBurst;16;Pickup;stylisé;CPU;mesh+light;;919;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_coinburst
+Deeper 5.1;sA_Megapack_v1;NS_CoinBurst2;16;Pickup;stylisé;CPU;mesh+light;;968;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_coinburst
+Deeper 5.1;sA_Megapack_v1;NS_Coin_Shower;16;Pickup;stylisé;CPU;mesh+light;;1103;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_coin_shower
+Deeper 5.1;sA_Megapack_v1;NS_PickUp_Aura;16;Pickup;stylisé;CPU;sprite+mesh;;1368;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup_aura
+Deeper 5.1;sA_Megapack_v1;NS_Pickup_1;16;Pickup;stylisé;CPU;sprite+mesh;;1224;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup
+Deeper 5.1;sA_Megapack_v1;NS_Pickup_2;16;Pickup;stylisé;CPU;sprite+mesh;;1428;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup
+Deeper 5.1;sA_Megapack_v1;NS_Pickup_3;16;Pickup;stylisé;CPU;sprite+mesh;;1484;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup
+Deeper 5.1;sA_Megapack_v1;NS_Pickup_4;16;Pickup;stylisé;CPU;sprite+mesh;;1391;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup
+Deeper 5.1;sA_Megapack_v1;NS_Pickup_5;16;Pickup;stylisé;CPU;sprite+mesh;;1468;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_pickup
+Deeper 5.1;FX_RPGEffects;NS_Status_LevelUp;17;Level-up/quête;semi-réaliste;CPU;sprite;oui;1509;FX_RPGEffects/ParticlesNiagara/StatusEffects/LevelUp;ns_status_levelup
+Deeper 5.1;FX_RPGEffects;NS_Status_Quest;17;Level-up/quête;semi-réaliste;CPU;sprite+mesh;;664;FX_RPGEffects/ParticlesNiagara/StatusEffects/Quest;ns_status_quest
+Migrate_Project;Free_Spells;NS_Free_Spells_LevelUp;17;Level-up/quête;stylisé;CPU;sprite+mesh;oui;3555;Free_Spells/VFX_Niagara;ns_free_spells_levelup
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_darkDust;18;Poussière;semi-réaliste;CPU;sprite;;942;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_darkdust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_iceDust;18;Poussière;semi-réaliste;CPU;sprite;;2011;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_icedust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_shineDust;18;Poussière;semi-réaliste;CPU;sprite;;1492;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_shinedust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_waterDust;18;Poussière;semi-réaliste;CPU;sprite;;862;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_waterdust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_waterDust_2;18;Poussière;semi-réaliste;CPU;sprite;;898;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_waterdust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_windDust;18;Poussière;semi-réaliste;CPU;mesh;oui;781;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_winddust
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_water;19;Eau;semi-réaliste;CPU;ribbon;;701;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_water
+Deeper 5.1;AdvancedMagicFX13;NS_ky_aquaStorm;19;Eau;semi-réaliste;CPU;sprite+mesh+light;;3636;AdvancedMagicFX13/Particles/Niagara;ns_ky_aquastorm
+Deeper 5.1;0_CoreGame;NS_Jump_Trail;21;Trail générique;projet PB;CPU;ribbon;;420;0_CoreGame/F_Effects/PB;ns_jump_trail
+Deeper 5.1;0_CoreGame;NS_Trail_Arcane;21;Trail générique;projet PB;CPU;ribbon;;391;0_CoreGame/F_Effects/Claude/Elements;ns_trail_arcane
+Deeper 5.1;0_CoreGame;NS_Trail_Foudre;21;Trail générique;projet PB;CPU;ribbon;;367;0_CoreGame/F_Effects/Claude/Elements;ns_trail_foudre
+Deeper 5.1;0_CoreGame;NS_Trail_Givre;21;Trail générique;projet PB;CPU;ribbon;;420;0_CoreGame/F_Effects/Claude/Elements;ns_trail_givre
+Deeper 5.1;0_CoreGame;NS_Trail_Lumiere;21;Trail générique;projet PB;CPU;ribbon;;413;0_CoreGame/F_Effects/Claude/Elements;ns_trail_lumiere
+Deeper 5.1;0_CoreGame;NS_Trail_Rupture;21;Trail générique;projet PB;CPU;ribbon;;386;0_CoreGame/F_Effects/Claude/Elements;ns_trail_rupture
+Deeper 5.1;0_CoreGame;NS_Trail_Saignement;21;Trail générique;projet PB;CPU;ribbon;;386;0_CoreGame/F_Effects/Claude/Elements;ns_trail_saignement
+Deeper 5.1;0_CoreGame;NS_Trail_Tenebres;21;Trail générique;projet PB;CPU;ribbon;;486;0_CoreGame/F_Effects/Claude/Elements;ns_trail_tenebres
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_dark;21;Trail générique;semi-réaliste;CPU;ribbon;;803;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_dark
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_ice;21;Trail générique;semi-réaliste;CPU;ribbon;;721;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_ice
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_primitive;21;Trail générique;semi-réaliste;CPU;ribbon;;478;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_primitive
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_primitive1;21;Trail générique;semi-réaliste;CPU;ribbon;;483;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_primitive
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_primitive2;21;Trail générique;semi-réaliste;CPU;ribbon;;654;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_primitive
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_shine;21;Trail générique;semi-réaliste;CPU;ribbon;;716;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_shine
+Deeper 5.1;AdvancedMagicFX12;NS_ky_trail_wind;21;Trail générique;semi-réaliste;CPU;ribbon;;760;AdvancedMagicFX12/particles/Niagara;ns_ky_trail_wind
+Migrate_Project;SwordTrailVFX;NS_Trail_01;21;Trail générique;stylisé;CPU;sprite+ribbon;;541;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_02;21;Trail générique;stylisé;CPU;sprite+ribbon;;543;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_03;21;Trail générique;stylisé;CPU;sprite+ribbon;;1162;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_04;21;Trail générique;stylisé;CPU;sprite+ribbon;;828;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_05;21;Trail générique;stylisé;CPU;sprite+ribbon;;812;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_06;21;Trail générique;stylisé;CPU;sprite+ribbon;;849;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_07;21;Trail générique;stylisé;CPU;sprite+ribbon;;848;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_08;21;Trail générique;stylisé;CPU;sprite+ribbon;;834;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_09;21;Trail générique;stylisé;CPU;sprite+ribbon;;835;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_10;21;Trail générique;stylisé;CPU;sprite+ribbon;;1748;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_11;21;Trail générique;stylisé;CPU;sprite+ribbon;;1738;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_12;21;Trail générique;stylisé;CPU;sprite+ribbon;;1884;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_13;21;Trail générique;stylisé;CPU;sprite+ribbon;;1335;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_14;21;Trail générique;stylisé;CPU;sprite+ribbon;;1662;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_15;21;Trail générique;stylisé;CPU;sprite+ribbon+light;;1315;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_16;21;Trail générique;stylisé;CPU;sprite+ribbon;;1319;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_17;21;Trail générique;stylisé;CPU;sprite+ribbon;;1319;SwordTrailVFX/VFX;ns_trail
+Migrate_Project;SwordTrailVFX;NS_Trail_18;21;Trail générique;stylisé;CPU;sprite+ribbon;;1319;SwordTrailVFX/VFX;ns_trail
+Deeper 5.1;sA_Megapack_v1;NS_Ice_Trail;21;Trail générique;stylisé;CPU;sprite;oui;1503;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_ice_trail
+Deeper 5.1;sA_Megapack_v1;NS_RibbonTrail;21;Trail générique;stylisé;CPU;ribbon;;642;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_ribbontrail
+Deeper 5.1;sA_Megapack_v1;NS_Speed_Trail;21;Trail générique;stylisé;CPU;sprite;oui;1009;sA_Megapack_v1/sA_StylizedAttacksPack/FX/NiagaraSystems;ns_speed_trail
+Deeper 5.1;AdvancedMagicFX13;NS_ky_flash1;22;Sort/magie générique;semi-réaliste;CPU;sprite+light;;3194;AdvancedMagicFX13/Particles/Niagara;ns_ky_flash
+Deeper 5.1;AdvancedMagicFX13;NS_ky_flash2;22;Sort/magie générique;semi-réaliste;CPU;sprite+light;oui;4107;AdvancedMagicFX13/Particles/Niagara;ns_ky_flash
+Deeper 5.1;AdvancedMagicFX13;NS_ky_gaither;22;Sort/magie générique;semi-réaliste;CPU;sprite+mesh+light;;3407;AdvancedMagicFX13/Particles/Niagara;ns_ky_gaither
+Deeper 5.1;AdvancedMagicFX13;NS_ky_storm;22;Sort/magie générique;semi-réaliste;CPU;sprite+mesh+light;oui;4663;AdvancedMagicFX13/Particles/Niagara;ns_ky_storm
+Deeper 5.1;FX_RPGEffects;NS_Mage_MagicSphere;22;Sort/magie générique;semi-réaliste;CPU;sprite+mesh;oui;1060;FX_RPGEffects/ParticlesNiagara/Mage/MagicSphere;ns_mage_magicsphere
+Deeper 5.1;FX_RPGEffects;NS_Mage_Whirlwind;22;Sort/magie générique;semi-réaliste;CPU;sprite+mesh;;1067;FX_RPGEffects/ParticlesNiagara/Mage/Whirlwind;ns_mage_whirlwind
+Deeper 5.1;FX_RPGEffects;NS_Priest_Sphere;22;Sort/magie générique;semi-réaliste;CPU;sprite+mesh;oui;952;FX_RPGEffects/ParticlesNiagara/Priest/Sphere;ns_priest_sphere
+Deeper 5.1;sA_Megapack_v1;NS_Cast;22;Sort/magie générique;stylisé;CPU;sprite+mesh;;1886;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_cast
+Deeper 5.1;sA_Megapack_v1;NS_Magic_1;22;Sort/magie générique;stylisé;CPU;sprite+mesh;;1420;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_magic
+Deeper 5.1;sA_Megapack_v1;NS_Magic_2;22;Sort/magie générique;stylisé;CPU;sprite+mesh;;1576;sA_Megapack_v1/sA_PickupSet_1/Fx/NiagaraSystems;ns_magic
+Deeper 5.1;sA_Megapack_v1;NS_Thorn_2;22;Sort/magie générique;stylisé;CPU;sprite+mesh;oui;3947;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_thorn
+Deeper 5.1;sA_Megapack_v1;NS_Thorn_3;22;Sort/magie générique;stylisé;CPU;sprite+mesh;oui;3655;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_thorn
+Deeper 5.1;sA_Megapack_v1;NS_Thorn_4;22;Sort/magie générique;stylisé;CPU;sprite+mesh;oui;3420;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_thorn
+Deeper 5.1;sA_Megapack_v1;NS_Thorns_1;22;Sort/magie générique;stylisé;CPU;sprite+mesh;oui;3846;sA_Megapack_v1/sA_SkillSet_1/Fx/NiagaraSystems;ns_thorns

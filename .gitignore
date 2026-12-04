@@ -1,0 +1,39 @@
+# Dépôt public : liste blanche stricte.
+# Tout est ignoré par défaut ; seuls les dossiers de notre propre travail sont publiés.
+/*
+
+!/.gitignore
+!/README.md
+!/LICENSE
+!/scripts/
+!/methodes_vfx/
+!/rapports/
+!/inventaire/
+!/references/
+
+# Jamais publiés (rappel explicite, déjà exclus par /*) :
+# VFX_Lab/ (projet Unreal : packs Fab/Marketplace, DerivedDataCache...), Test/,
+# sauvegardes/, _a_supprimer/, previews/, travail/, .mcp.json,
+# textures/ et meshes/ (publiés plus tard, quand le projet sera terminé)
+
+# Sorties lourdes ou régénérables dans les dossiers publiés
+/scripts/slash_feu_unique/out/
+*.npy
+__pycache__/
+*.pyc
+
+# Images qui montrent des assets de packs
+/textures/impact/reference_pack_vs_flux3.png
+
+# Binaires Unreal, secrets et fichiers locaux, où qu'ils soient
+*.uasset
+*.umap
+*.uexp
+*.ubulk
+.env
+.env.*
+*.key
+*.pem
+*.log
+Thumbs.db
+desktop.ini

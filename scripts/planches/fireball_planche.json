@@ -1,0 +1,51 @@
+{
+ "prefixe": "f4",
+ "source": "FB",
+ "nombre": 62,
+ "pas": 0.0356,
+ "bandeau": "BOULE DE FEU COMPLÈTE (BP_VFXC_Fireball)",
+ "colonnes": 2,
+ "moments": [
+  [
+   1,
+   "TIR",
+   "#ffd27a"
+  ],
+  [
+   4,
+   "VOL",
+   "#ffb35c"
+  ],
+  [
+   9,
+   "VOL",
+   "#ffb35c"
+  ],
+  [
+   17,
+   "IMPACT",
+   "#ff8a3d"
+  ],
+  [
+   20,
+   "IMPACT",
+   "#ff8a3d"
+  ],
+  [
+   25,
+   "IMPACT",
+   "#ff8a3d"
+  ],
+  [
+   32,
+   "DISSIPATION",
+   "#c9a58c"
+  ],
+  [
+   42,
+   "DISSIPATION",
+   "#c9a58c"
+  ]
+ ],
+ "planche": "previews/composes/Fireball.png"
+}

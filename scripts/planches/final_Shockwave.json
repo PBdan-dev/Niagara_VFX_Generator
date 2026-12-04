@@ -1,0 +1,58 @@
+{
+ "bandeau": "ONDE DE CHOC : version Pack, version Flux et variante glace",
+ "motif": "w7_{moment}_{source}.txt",
+ "cellule": [
+  540,
+  350
+ ],
+ "zoom": 1.0,
+ "colonnes": [
+  [
+   "0",
+   "≈ 0,01 s"
+  ],
+  [
+   "1",
+   "≈ 0,08 s"
+  ],
+  [
+   "2",
+   "≈ 0,15 s"
+  ],
+  [
+   "4",
+   "≈ 0,29 s"
+  ],
+  [
+   "6",
+   "≈ 0,42 s"
+  ]
+ ],
+ "lignes": [
+  [
+   "PACK",
+   [
+    "VERSION PACK",
+    "NS_T_Shockwave"
+   ],
+   "#ebebeb"
+  ],
+  [
+   "FLUX",
+   [
+    "VERSION FLUX",
+    "NS_T_Shockwave_Flux"
+   ],
+   "#ffd778"
+  ],
+  [
+   "ICE",
+   [
+    "GLACE (FLUX)",
+    "NS_Shockwave_Flux_Ice_01",
+    "bleu glacé, x1,2"
+   ],
+   "#78c8ff"
+  ]
+ ]
+}

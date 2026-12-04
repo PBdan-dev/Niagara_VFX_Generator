@@ -1,0 +1,1 @@
+{"bandeau": "Essai br1 : briques", "motif": "br1_{moment}_{source}.txt", "cellule": [420, 260], "zoom": 1.0, "colonnes": [["0", "0"], ["1", "1"], ["3", "3"], ["5", "5"]], "lignes": [["BFLASH", ["Flash"], "#ebebeb"], ["BGLOW", ["GroundGlow"], "#ebebeb"], ["BRISE", ["Rising"], "#ebebeb"]]}

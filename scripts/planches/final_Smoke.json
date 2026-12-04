@@ -1,0 +1,3 @@
+{"bandeau": "FUMÉE CARTOON : version Pack, version Flux et variante glace", "motif": "m6_{moment}_{source}.txt", "cellule": [440, 400], "zoom": 1.0,
+ "colonnes": [["0","≈ 0,02 s"],["2","≈ 0,24 s"],["4","≈ 0,46 s"],["6","≈ 0,68 s"],["8","≈ 0,90 s"],["9","≈ 1,01 s"]],
+ "lignes": [["PACK", ["VERSION PACK", "NS_T_Smoke", "note 3,2 / 5"], "#ebebeb"], ["FLUX", ["VERSION FLUX", "NS_T_Smoke_Flux", "note 4,2 / 5, retenue"], "#ffd778"], ["ICE", ["GLACE (FLUX)", "NS_Smoke_Flux_Ice_01", "bleu glacé, x1,2"], "#78c8ff"]]}

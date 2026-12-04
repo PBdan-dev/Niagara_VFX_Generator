@@ -1,0 +1,1 @@
+{"prefixe": "wg", "source": "WV3", "nombre": 30, "pas": 0.02, "bandeau": "EAU v3", "colonnes": 4, "moments": [[1, "IMPACT", "#9fd0ff"], [5, "COURONNE", "#9fd0ff"], [10, "GOUTTES", "#9fd0ff"], [18, "ONDES", "#9fd0ff"]], "planche": "travail/water_v3_sequence.png", "gif": "previews/final/Water_v3.gif"}

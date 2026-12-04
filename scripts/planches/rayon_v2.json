@@ -1,0 +1,4 @@
+{"prefixe": "r2", "source": "BV2", "nombre": 24, "pas": 0.08,
+ "bandeau": "RAYON v2 : texture qui défile (MI_V2_BeamFlow_Flux, PanU = -1,5)", "colonnes": 4,
+ "moments": [[0, "DÉFILEMENT", "#8fd3ff"], [3, "DÉFILEMENT", "#8fd3ff"], [6, "DÉFILEMENT", "#8fd3ff"], [9, "DÉFILEMENT", "#8fd3ff"]],
+ "planche": "travail/rayon_v2_sequence.png", "gif": "previews/final/Beam_v2.gif", "mp4": "previews/final/Beam_v2.mp4"}

@@ -1,0 +1,1 @@
+{"prefixe": "m2g", "source": "M2", "nombre": 25, "pas": 0.2, "bandeau": "BRUME v2 : mouvement lent (≈ 5 s)", "colonnes": 4, "moments": [[0, "0 s", "#dde6f5"], [8, "1,6 s", "#dde6f5"], [16, "3,2 s", "#dde6f5"], [24, "4,8 s", "#dde6f5"]], "planche": "travail/mist_v2_sequence.png", "gif": "previews/final/Mist_v2.gif"}

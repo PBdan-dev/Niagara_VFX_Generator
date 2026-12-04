@@ -1,0 +1,417 @@
+{
+ "/Game/VFXCreator/Materials/M_VFXC_BeamCylinder": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_BenchDark": {
+  "params": [],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Opaque\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_BenchDarkLit": {
+  "params": [],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Opaque\",\"ShadingModel\":\"MSM_DefaultLit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_DebrisLit": {
+  "params": [],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Opaque\",\"ShadingModel\":\"MSM_DefaultLit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_Distortion": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "NoiseSpeed"
+   },
+   {
+    "type": "Scalar",
+    "name": "Strength"
+   },
+   {
+    "type": "Texture",
+    "name": "Noise"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_DustSoft": {
+  "params": [
+   {
+    "type": "Texture",
+    "name": "Bruit1"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit2"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_Erosion": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Hardness"
+   },
+   {
+    "type": "Scalar",
+    "name": "Shade_Threshold"
+   },
+   {
+    "type": "Scalar",
+    "name": "Shade_Hardness"
+   },
+   {
+    "type": "Scalar",
+    "name": "Shade_Dark"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FireToonMesh": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FireToonSprite": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlashCel": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlashCelCold": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlashCelIce_v2": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlipbookAdditif": {
+  "params": [
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Additive\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":true}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlipbookGradient": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Seuil_Milieu"
+   },
+   {
+    "type": "Scalar",
+    "name": "Seuil_Coeur"
+   },
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Vector",
+    "name": "Couleur_Bord"
+   },
+   {
+    "type": "Vector",
+    "name": "Couleur_Milieu"
+   },
+   {
+    "type": "Vector",
+    "name": "Couleur_Coeur"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":true}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlipbookPoison": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Glow"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FlipbookTranslucide": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":false,\"bUsedWithNiagaraRibbons\":true}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FrostGround": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit1"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit2"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_FrostGround_v2": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit1"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit2"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_IceCrystal": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Opaque\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":false,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_IceCrystal_v2": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Fissure1"
+   },
+   {
+    "type": "Texture",
+    "name": "Fissure2"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Opaque\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":false,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_Mist": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "NoiseSpeed"
+   },
+   {
+    "type": "Scalar",
+    "name": "NoiseAmount"
+   },
+   {
+    "type": "Scalar",
+    "name": "NoiseTiling"
+   },
+   {
+    "type": "Scalar",
+    "name": "CameraFadeNear"
+   },
+   {
+    "type": "Scalar",
+    "name": "CameraFadeFar"
+   },
+   {
+    "type": "Scalar",
+    "name": "DepthFadeDistance"
+   },
+   {
+    "type": "Texture",
+    "name": "Noise"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_Panner": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "PanU"
+   },
+   {
+    "type": "Scalar",
+    "name": "PanV"
+   },
+   {
+    "type": "Scalar",
+    "name": "Wave"
+   },
+   {
+    "type": "Scalar",
+    "name": "WaveFreq"
+   },
+   {
+    "type": "Scalar",
+    "name": "FresnelExp"
+   },
+   {
+    "type": "Scalar",
+    "name": "FresnelWeight"
+   },
+   {
+    "type": "Scalar",
+    "name": "Intensity"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":true}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_SandFunnel": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit1"
+   },
+   {
+    "type": "Texture",
+    "name": "Bruit2"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_SandFunnel_v2": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Texture",
+    "name": "Tex1"
+   },
+   {
+    "type": "Texture",
+    "name": "Tex2"
+   },
+   {
+    "type": "Texture",
+    "name": "Tex3"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_SlashSwoosh": {
+  "params": [
+   {
+    "type": "Scalar",
+    "name": "Trainee"
+   },
+   {
+    "type": "Scalar",
+    "name": "Emissive"
+   },
+   {
+    "type": "Vector",
+    "name": "Couleur_Bord"
+   },
+   {
+    "type": "Vector",
+    "name": "Couleur_Coeur"
+   },
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_SoftShadow": {
+  "params": [],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":true,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ },
+ "/Game/VFXCreator/Materials/M_VFXC_WaveSurface": {
+  "params": [
+   {
+    "type": "Texture",
+    "name": "Texture"
+   }
+  ],
+  "props": "{\"MaterialDomain\":\"MD_Surface\",\"BlendMode\":\"BLEND_Translucent\",\"ShadingModel\":\"MSM_Unlit\",\"TwoSided\":true,\"bUsedWithNiagaraSprites\":false,\"bUsedWithNiagaraMeshParticles\":true,\"bUsedWithNiagaraRibbons\":false}"
+ }
+}
